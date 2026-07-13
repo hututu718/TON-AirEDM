@@ -329,7 +329,7 @@ public class DataProcess {
 
 					// Clamped at half of the total simulation timeline to avoid infinite blocks
 					int lifetime = 1 + (int)(-Math.log(1 - rad.nextDouble()) / lambdaSlow);
-					lifetime = Math.min(ConstNum.nTimeSlots / 2, lifetime);
+					//lifetime = Math.min(ConstNum.nTimeSlots / 2, lifetime);
 					bot.setLifetime(lifetime);
 
 					bot.setDataSize(ConstNum.minTaskSize);
